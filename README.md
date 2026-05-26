@@ -2,7 +2,31 @@
 
 A simple beginner-friendly semantic similarity search application built with Python, Streamlit, Hugging Face sentence-transformers, and FAISS.
 
-The app loads sample `.txt` files from the `documents` folder, creates embeddings using `all-MiniLM-L6-v2`, stores the embeddings in FAISS, and returns the top 3 most similar text chunks for a natural language query.
+## Live Deployment
+
+[Open the deployed Streamlit app](https://similarity-search-rcoem.streamlit.app/)
+
+## About
+
+This project demonstrates semantic similarity search using embeddings and a vector database. Users can enter natural language queries, and the app retrieves the most semantically similar text chunks from sample TXT documents.
+
+## Description
+
+The app loads sample `.txt` files from the `documents` folder, generates embeddings using the Hugging Face sentence-transformers model `all-MiniLM-L6-v2`, stores those embeddings in a FAISS vector database, and returns the top 3 most similar text chunks with similarity scores.
+
+## Assignment Criteria
+
+| Requirement | Status |
+|---|---|
+| Generate embeddings using a Hugging Face model | Complete |
+| Use model `all-MiniLM-L6-v2` | Complete |
+| Store embeddings in a vector database | Complete, using FAISS |
+| Build a UI using Gradio or Streamlit | Complete, using Streamlit |
+| Search documents using natural language | Complete |
+| Retrieve the most semantically similar results | Complete |
+| Return top 3 results with similarity scores | Complete |
+| Deploy the application | Complete |
+| Submit the deployment link | https://similarity-search-rcoem.streamlit.app/ |
 
 ## Folder Structure
 
@@ -66,18 +90,15 @@ http://localhost:8501
 
 ## Push to GitHub
 
-Initialize Git, commit the project, and push it to GitHub:
+Commit and push changes to the GitHub repository:
 
 ```bash
-git init
 git add .
-git commit -m "Add semantic similarity search app"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
+git commit -m "Update README with deployment details"
+git push origin master
 ```
 
-Replace `YOUR-USERNAME` and `YOUR-REPOSITORY` with your GitHub username and repository name.
+Repository: [Pranav0931/Similarity-Search](https://github.com/Pranav0931/Similarity-Search.git)
 
 ## Deploy on Streamlit Cloud
 
@@ -95,6 +116,12 @@ app.py
 7. Click **Deploy**.
 
 Streamlit Cloud will install the packages from `requirements.txt` and run the app online.
+
+This project is deployed at:
+
+```text
+https://similarity-search-rcoem.streamlit.app/
+```
 
 ## Example Queries
 
