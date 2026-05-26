@@ -1,0 +1,5 @@
+Artificial intelligence is a field of computer science that focuses on creating systems that can perform tasks that usually require human intelligence. These tasks include understanding language, recognizing images, making decisions, and solving problems.
+
+Machine learning is an important part of artificial intelligence. Instead of writing exact rules for every task, developers train models using data. The model learns patterns from the data and uses those patterns to make predictions or recommendations.
+
+Artificial intelligence is used in many everyday applications. Search engines use it to rank results, email services use it to detect spam, and virtual assistants use it to understand spoken commands. AI can also help doctors, teachers, businesses, and researchers work more efficiently.

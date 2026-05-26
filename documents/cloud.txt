@@ -1,0 +1,5 @@
+Cloud computing allows people and organizations to use computing resources over the internet. Instead of buying and maintaining physical servers, users can rent storage, databases, networking, and computing power from cloud providers.
+
+Cloud services help businesses build and deploy applications quickly. Teams can scale resources up or down based on demand, which helps control costs and improve performance. Cloud platforms also provide tools for security, monitoring, and backups.
+
+Many modern applications use the cloud because it is flexible and reliable. Websites, mobile apps, machine learning systems, and data pipelines often run on cloud infrastructure. This makes it easier for teams to serve users around the world.
